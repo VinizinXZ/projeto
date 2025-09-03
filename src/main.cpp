@@ -6,6 +6,9 @@
 #include <OneWire.h>
 #include <DallasTemperature.h>
 
+// pinto grosso fino 
+
+
 LiquidCrystal_I2C lcd(0x27, 16, 2);
 byte grau[8] = {
   B00001100,
